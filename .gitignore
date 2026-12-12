@@ -1,0 +1,5 @@
+build/
+bkps/
+.vscode/
+*.o
+*.out
